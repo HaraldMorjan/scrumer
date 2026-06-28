@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-elevated: var(--elevated);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg: #0a120e;
+  --surface: #111a14;
+  --surface-2: #162019;
+  --elevated: #1c2a21;
+  --text: #e8f0ea;
+  --muted: #8fa896;
+  --border: #243328;
+  --accent: #43a047;
+  --accent-soft: rgba(67, 160, 71, 0.16);
+  --success: #43a047;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --col-todo: #64748b;
+  --col-progress: #66bb6a;
+  --col-review: #26a69a;
+  --col-done: #2e7d32;
+}
+
+.light {
+  --bg: #f2f7f3;
+  --surface: #ffffff;
+  --surface-2: #eef5ef;
+  --elevated: #e0ebe1;
+  --text: #142018;
+  --muted: #5c7260;
+  --border: #d0dfd2;
+  --accent-soft: rgba(67, 160, 71, 0.12);
+}
+
+html, body, #root { min-height: 100%; }
+body { background: var(--bg); color: var(--text); font-family: var(--font-sans); }
+
+.app-grid {
+  background-image:
+    radial-gradient(ellipse 70% 50% at 10% -10%, rgba(67, 160, 71, 0.14), transparent),
+    radial-gradient(ellipse 50% 40% at 90% 0%, rgba(46, 125, 50, 0.1), transparent);
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
